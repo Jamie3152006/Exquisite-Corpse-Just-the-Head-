@@ -1,0 +1,9 @@
+Partners: Anneke and Jooyeon 
+
+Design Process: I first sketched a whole cohesive body as I did not know what part I would be assigned to do. After being assigned the head, I wanted to make it so that it was geometric in a way where it would be easy to translate my sketch into code, but still have shadows and curves. I was able to achieve this by breaking down the parts into basic shapes, overlapping a lot of them to create more curves and complex silhouettes. I wanted a pop of red in my drawing, as the other colors would be more neutral. I chose a brighter red to make it stand out, as well as adding a glowing effect to futher emphasize it. At first I wanted to make a couple of her hair strands sway, but I wasn't able to achieve that, but along the way of figuring out the code, I was able to create this moving halo, so I adjusted my design. Lastly, I added some blinking to give further interaction to the sketch. 
+
+My background story was dependent on my finishing sketch, as I did not know where I wanted to take it, but after making the halo, I knew I wanted her to be a fallen angle. This is the link to my story: https://docs.google.com/document/d/1OI427yeafEA83Ymw_5F-N5gIt9mS50Z7_kNR9ZFokE0/edit?usp=sharing
+
+Collective Story: https://docs.google.com/document/d/1fkbBy7nSdSbRIdD9TwFEYGgVLve5fhNUHrNZBJad6yI/edit?usp=sharing
+
+Reflections: I think overall this was a fun project, I enjoyed collaborating with my classmates and discussing design choices, as well as what kind of story we could create from it. I think this was a nice way to experience other's styles as well as seeing what kind of coding they are good at or gravitate towards. It is nice seeing it all come together in the end, and though it may not be cohesive, the individaulity within each section is just as fun to look at. 
